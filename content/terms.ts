@@ -1,4 +1,4 @@
-import { lineBooking, site } from "@/content/site";
+import { lineBooking } from "@/content/site";
 
 // Copy for the terms-and-payment flow (Figma 91:1749 / 91:1856 terms, 95:1788 / 95:2193
 // payment), kept apart from layout so copy changes do not touch components.
@@ -94,9 +94,8 @@ export const payment = {
   qrAlt: "QR พร้อมเพย์สำหรับชำระค่าบริการคลับฮวงจุ้ยแห่งประเทศไทย",
   // The saved file's name on the visitor's device.
   qrFileName: "fengshuiclub-promptpay-qr.png",
-  // PLACEHOLDER (Figma's mock-up values): replace with the club's real account name and
-  // QR before this goes live.
-  accountName: `ชื่อบัญชี: บริษัท ${site.name} จำกัด`,
+  // The name on the club's PromptPay account, as printed on its Thai QR (2026-12-07).
+  accountName: "ชื่อบัญชี: สุปราณี แท่นศรีเจริญ",
   // Phones say บันทึกรูป QR (Figma 95:2542), wider screens บันทึกรูป (95:2125).
   save: "บันทึกรูป",
   saveCompact: "บันทึกรูป QR",
