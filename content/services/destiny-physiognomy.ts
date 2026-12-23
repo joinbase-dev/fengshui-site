@@ -67,4 +67,7 @@ export const destinyPhysiognomy: ServiceDetail = {
       ],
     },
   ],
+  cta: "จองคิวทันที",
+  ctaHref:
+    "https://script.google.com/macros/s/AKfycbziuanb9naRzaR121QYBNbOy0vMA_2IgrQUUZx6_KajcStgfwn8znISlbKTat2UMKUW/exec",
 };

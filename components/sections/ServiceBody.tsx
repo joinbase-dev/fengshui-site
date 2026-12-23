@@ -89,7 +89,7 @@ export function ServiceBody({ service, variant }: ServiceBodyProps) {
           </div>
         </div>
       </div>
-      <ConsultLink label={service.cta} tone={variant === "overlay" ? "light" : "red"} />
+      <ConsultLink label={service.cta} href={service.ctaHref} tone={variant === "overlay" ? "light" : "red"} />
     </div>
   );
 }

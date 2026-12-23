@@ -51,7 +51,9 @@ export type ServiceDetail = {
   // service has photos; the overlay then leaves the carousel out.
   gallery: GalleryPhoto[];
   body: ServiceBodyBlock[];
-  // The red link at the end of the overlay, when it is not "ปรึกษาอาจารย์ดำรงชัย". It
-  // still opens the club's LINE account, the only booking channel.
+  // The red link at the end of the overlay, when it is not "ปรึกษาอาจารย์ดำรงชัย".
   cta?: string;
+  // Where that link goes, when it is not the club's LINE account (for example a
+  // service's own booking form).
+  ctaHref?: string;
 };
